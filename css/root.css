@@ -1,0 +1,36 @@
+:root {
+  --bg-primary: #05203d;
+  --text-hover-color: #bebebe;
+  --primary-border: #373f47;
+  --btn-color: #555;
+  --btn-border: #666;
+  --check-bg: #4090db;
+  --text-color-1: #fff;
+}
+
+body {
+      user-select: none !important;
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      -khtml-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+}
+
+img {
+  -webkit-user-drag: none;
+  user-drag: none;
+  pointer-events: none;
+}
+
+/* ========== SELEÇÃO DE TEXTO ========== */
+::selection {
+  background-color: var(--check-bg);
+  color: #fff;
+}
+
+/* ========== SCROLLBAR GLOBAL ========== */
+::-webkit-scrollbar {
+  display: none;
+}
